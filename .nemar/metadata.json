@@ -1,7 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Longitudinal Multitask Wireless ECoG Data from Two Fully Implanted Macaca fuscata",
+  "description": "A longitudinal wireless subdural electrocorticography (ECoG) dataset recorded from two fully implanted Japanese macaques (Macaca fuscata). Recordings were acquired several times per week using an inductively powered wireless implant across multiple tasks, including rest, pressing, reaching, listening, and sensory evoked potentials. The data are organized according to the iEEG-BIDS specification to support reproducible neuroscience research.",
+  "methods_description": "Wireless, inductively powered subdural ECoG implants recorded from fully implanted macaques several times each week. Raw .bin recordings from a custom acquisition system were converted to EDF files in BIDS iEEG structure, with channels.tsv listing ECoG, trigger, and auxiliary channels and events.tsv giving task timing.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -19,6 +21,30 @@
     "Shinji Nishimoto": {},
     "Takufumi Yanagisawa": {}
   },
+  "keywords": [
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "wireless ECoG"
+    },
+    {
+      "term": "Macaca fuscata",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000080527"
+    },
+    {
+      "term": "longitudinal recordings"
+    },
+    {
+      "term": "task-based neurophysiology"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds006890.v1.0.0",
@@ -38,29 +64,29 @@
   ],
   "funding_references": [
     {
-      "funder_name": "JST",
+      "funder_name": "Japan Science and Technology Agency (JST)",
       "award_number": "JPMJER1801"
     },
     {
-      "funder_name": "JST Moonshot R&D",
+      "funder_name": "Moonshot R&D",
       "award_number": "JPMJMS2012"
     },
     {
-      "funder_name": "JST CREST",
+      "funder_name": "CREST",
       "award_number": "JPMJCR18A5"
     },
     {
-      "funder_name": "JST AIP",
+      "funder_name": "AIP",
       "award_number": "JPMJCR24U2"
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
-    "44.2 GB (887 files)"
+    "41.17 GB (887 files)"
   ],
   "formats": [
     ".edf",
@@ -70,49 +96,6 @@
     ".tsv",
     ".wav",
     ".yml"
-  ],
-  "description": "A longitudinal wireless subdural electrocorticography (ECoG) dataset from two fully implanted macaque monkeys (Macaca fuscata), organized in BIDS-iEEG format. The dataset comprises multiple recording sessions acquired weekly using an inductively powered wireless implant during rest and task-based conditions (pressing, reaching, listening, and sensorimotor tasks). This resource enables reproducible research in primate neurophysiology and brain-computer interface development. The dataset was independently curated and reorganized from in-house raw recordings (.bin files) using a custom BIDS converter. The original in-house raw recordings that served as the source for this BIDS-organized dataset are not publicly released. While a related version exists on OpenNeuro (ds006890), this dataset represents an independently maintained BIDS reorganization of the original in-house recordings.",
-  "methods_description": "Wireless subdural ECoG recordings were acquired using an inductively powered implant with uniform sampling rates across sessions. Data were recorded during multiple task conditions including rest, pressing, reaching, listening, and sensorimotor tasks (abbreviated as 'sep'). Recordings include physiological ECoG channels, trigger channels, and auxiliary channels, with electrode locations and coordinate systems documented in BIDS-compliant metadata files. Raw .bin recordings were converted to BIDS-iEEG format using a custom Python-based converter. This dataset was independently curated from in-house raw recordings; while a related version is available on OpenNeuro (ds006890), this represents a separate BIDS reorganization maintained independently.",
-  "keywords": [
-    {
-      "term": "electrocorticography"
-    },
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "wireless neural recording"
-    },
-    {
-      "term": "Macaca fuscata"
-    },
-    {
-      "term": "longitudinal study"
-    },
-    {
-      "term": "task-based neurophysiology"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "primate neurophysiology"
-    },
-    {
-      "term": "BIDS"
-    },
-    {
-      "term": "wireless implant"
-    },
-    {
-      "term": "subdural ECoG"
-    },
-    {
-      "term": "inductive coupling"
-    },
-    {
-      "term": "non-human primate"
-    }
   ],
   "source_hash": "34cbaae5c890c81d1f7417cb51425ab1c2b638abe11fa8bbb4b8c5e39e2ebeac"
 }
